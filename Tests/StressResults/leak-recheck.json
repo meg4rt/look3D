@@ -1,0 +1,1340 @@
+{
+  "scanCases": [
+    {
+      "case": "native-control",
+      "iterations": 0,
+      "exit": 0,
+      "complete": true,
+      "leakBlocks": 0,
+      "leakBytes": 0,
+      "samples": []
+    },
+    {
+      "case": "ascii",
+      "iterations": 100,
+      "exit": 0,
+      "complete": true,
+      "leakBlocks": 0,
+      "leakBytes": 0,
+      "samples": []
+    },
+    {
+      "case": "binary",
+      "iterations": 100,
+      "exit": 0,
+      "complete": true,
+      "leakBlocks": 0,
+      "leakBytes": 0,
+      "samples": []
+    },
+    {
+      "case": "mixed",
+      "iterations": 60,
+      "exit": 0,
+      "complete": true,
+      "leakBlocks": 0,
+      "leakBytes": 0,
+      "samples": []
+    },
+    {
+      "case": "ui-control",
+      "iterations": 0,
+      "exit": 0,
+      "complete": true,
+      "leakBlocks": 0,
+      "leakBytes": 0,
+      "samples": [
+        {
+          "alive": {},
+          "footMiB": 10.906867980957031,
+          "heapMiB": 2.0859375,
+          "metalMiB": 0.078125,
+          "round": 0,
+          "rssMiB": 37.578125
+        },
+        {
+          "alive": {},
+          "footMiB": 10.984992980957031,
+          "heapMiB": 2.1279296875,
+          "metalMiB": 0.078125,
+          "round": -1,
+          "rssMiB": 37.9375
+        }
+      ]
+    },
+    {
+      "case": "windows",
+      "iterations": 60,
+      "exit": 0,
+      "complete": true,
+      "leakBlocks": 0,
+      "leakBytes": 0,
+      "samples": [
+        {
+          "alive": {},
+          "footMiB": 13.797492980957031,
+          "heapMiB": 2.08013916015625,
+          "metalMiB": 0.078125,
+          "round": 0,
+          "rssMiB": 40.46875
+        },
+        {
+          "alive": {},
+          "footMiB": 48.93846130371094,
+          "heapMiB": 9.751266479492188,
+          "metalMiB": 0.90625,
+          "round": 1,
+          "rssMiB": 98.796875
+        },
+        {
+          "alive": {},
+          "footMiB": 70.28221130371094,
+          "heapMiB": 10.952117919921875,
+          "metalMiB": 0.90625,
+          "round": 2,
+          "rssMiB": 129.71875
+        },
+        {
+          "alive": {},
+          "footMiB": 86.36033630371094,
+          "heapMiB": 11.018463134765625,
+          "metalMiB": 0.453125,
+          "round": 3,
+          "rssMiB": 130.59375
+        },
+        {
+          "alive": {},
+          "footMiB": 70.54783630371094,
+          "heapMiB": 11.150482177734375,
+          "metalMiB": 0.453125,
+          "round": 4,
+          "rssMiB": 130.046875
+        },
+        {
+          "alive": {},
+          "footMiB": 114.71975708007812,
+          "heapMiB": 11.186355590820312,
+          "metalMiB": 0.453125,
+          "round": 5,
+          "rssMiB": 174.25
+        },
+        {
+          "alive": {},
+          "footMiB": 130.65725708007812,
+          "heapMiB": 11.267913818359375,
+          "metalMiB": 0.453125,
+          "round": 6,
+          "rssMiB": 174.875
+        },
+        {
+          "alive": {},
+          "footMiB": 114.84475708007812,
+          "heapMiB": 11.316940307617188,
+          "metalMiB": 0.453125,
+          "round": 7,
+          "rssMiB": 174.40625
+        },
+        {
+          "alive": {},
+          "footMiB": 130.81350708007812,
+          "heapMiB": 11.395645141601562,
+          "metalMiB": 0.453125,
+          "round": 8,
+          "rssMiB": 175.0625
+        },
+        {
+          "alive": {},
+          "footMiB": 114.96975708007812,
+          "heapMiB": 11.437835693359375,
+          "metalMiB": 0.453125,
+          "round": 9,
+          "rssMiB": 174.5625
+        },
+        {
+          "alive": {},
+          "footMiB": 115.31350708007812,
+          "heapMiB": 11.528457641601562,
+          "metalMiB": 0.453125,
+          "round": 10,
+          "rssMiB": 174.875
+        },
+        {
+          "alive": {},
+          "footMiB": 131.32913208007812,
+          "heapMiB": 11.577224731445312,
+          "metalMiB": 0.453125,
+          "round": 11,
+          "rssMiB": 175.671875
+        },
+        {
+          "alive": {},
+          "footMiB": 118.39163208007812,
+          "heapMiB": 11.592575073242188,
+          "metalMiB": 0.453125,
+          "round": 12,
+          "rssMiB": 177.96875
+        },
+        {
+          "alive": {},
+          "footMiB": 118.45413208007812,
+          "heapMiB": 11.650054931640625,
+          "metalMiB": 0.453125,
+          "round": 13,
+          "rssMiB": 178.09375
+        },
+        {
+          "alive": {},
+          "footMiB": 134.42288208007812,
+          "heapMiB": 11.74749755859375,
+          "metalMiB": 0.453125,
+          "round": 14,
+          "rssMiB": 178.75
+        },
+        {
+          "alive": {},
+          "footMiB": 118.57913208007812,
+          "heapMiB": 11.762939453125,
+          "metalMiB": 0.453125,
+          "round": 15,
+          "rssMiB": 178.265625
+        },
+        {
+          "alive": {},
+          "footMiB": 118.78225708007812,
+          "heapMiB": 11.8538818359375,
+          "metalMiB": 0.453125,
+          "round": 16,
+          "rssMiB": 178.4375
+        },
+        {
+          "alive": {},
+          "footMiB": 134.48538208007812,
+          "heapMiB": 11.886856079101562,
+          "metalMiB": 0.453125,
+          "round": 17,
+          "rssMiB": 178.921875
+        },
+        {
+          "alive": {},
+          "footMiB": 118.90725708007812,
+          "heapMiB": 11.972091674804688,
+          "metalMiB": 0.453125,
+          "round": 18,
+          "rssMiB": 178.59375
+        },
+        {
+          "alive": {},
+          "footMiB": 118.86038208007812,
+          "heapMiB": 11.999053955078125,
+          "metalMiB": 0.453125,
+          "round": 19,
+          "rssMiB": 178.609375
+        },
+        {
+          "alive": {},
+          "footMiB": 134.86038208007812,
+          "heapMiB": 12.092269897460938,
+          "metalMiB": 0.453125,
+          "round": 20,
+          "rssMiB": 179.296875
+        },
+        {
+          "alive": {},
+          "footMiB": 119.03225708007812,
+          "heapMiB": 12.128280639648438,
+          "metalMiB": 0.453125,
+          "round": 21,
+          "rssMiB": 178.8125
+        },
+        {
+          "alive": {},
+          "footMiB": 135.04788208007812,
+          "heapMiB": 12.220077514648438,
+          "metalMiB": 0.453125,
+          "round": 22,
+          "rssMiB": 179.515625
+        },
+        {
+          "alive": {},
+          "footMiB": 119.20413208007812,
+          "heapMiB": 12.245834350585938,
+          "metalMiB": 0.453125,
+          "round": 23,
+          "rssMiB": 179.015625
+        },
+        {
+          "alive": {},
+          "footMiB": 119.31350708007812,
+          "heapMiB": 12.34039306640625,
+          "metalMiB": 0.453125,
+          "round": 24,
+          "rssMiB": 179.109375
+        },
+        {
+          "alive": {},
+          "footMiB": 135.03225708007812,
+          "heapMiB": 12.408676147460938,
+          "metalMiB": 0.453125,
+          "round": 25,
+          "rssMiB": 179.609375
+        },
+        {
+          "alive": {},
+          "footMiB": 119.50100708007812,
+          "heapMiB": 12.461898803710938,
+          "metalMiB": 0.453125,
+          "round": 26,
+          "rssMiB": 179.328125
+        },
+        {
+          "alive": {},
+          "footMiB": 119.45413208007812,
+          "heapMiB": 12.501205444335938,
+          "metalMiB": 0.453125,
+          "round": 27,
+          "rssMiB": 179.34375
+        },
+        {
+          "alive": {},
+          "footMiB": 135.51663208007812,
+          "heapMiB": 12.621658325195312,
+          "metalMiB": 0.453125,
+          "round": 28,
+          "rssMiB": 180.09375
+        },
+        {
+          "alive": {},
+          "footMiB": 119.70413208007812,
+          "heapMiB": 12.65313720703125,
+          "metalMiB": 0.453125,
+          "round": 29,
+          "rssMiB": 179.640625
+        },
+        {
+          "alive": {},
+          "footMiB": 135.82913208007812,
+          "heapMiB": 12.728073120117188,
+          "metalMiB": 0.453125,
+          "round": 30,
+          "rssMiB": 180.453125
+        },
+        {
+          "alive": {},
+          "footMiB": 135.73538208007812,
+          "heapMiB": 12.748672485351562,
+          "metalMiB": 0.453125,
+          "round": 31,
+          "rssMiB": 180.4375
+        },
+        {
+          "alive": {},
+          "footMiB": 120.29788208007812,
+          "heapMiB": 12.840667724609375,
+          "metalMiB": 0.453125,
+          "round": 32,
+          "rssMiB": 180.25
+        },
+        {
+          "alive": {},
+          "footMiB": 135.96975708007812,
+          "heapMiB": 12.884307861328125,
+          "metalMiB": 0.453125,
+          "round": 33,
+          "rssMiB": 180.765625
+        },
+        {
+          "alive": {},
+          "footMiB": 120.32913208007812,
+          "heapMiB": 12.951171875,
+          "metalMiB": 0.453125,
+          "round": 34,
+          "rssMiB": 180.375
+        },
+        {
+          "alive": {},
+          "footMiB": 120.26663208007812,
+          "heapMiB": 12.973403930664062,
+          "metalMiB": 0.453125,
+          "round": 35,
+          "rssMiB": 180.375
+        },
+        {
+          "alive": {},
+          "footMiB": 136.29788208007812,
+          "heapMiB": 13.065277099609375,
+          "metalMiB": 0.453125,
+          "round": 36,
+          "rssMiB": 181.09375
+        },
+        {
+          "alive": {},
+          "footMiB": 120.45413208007812,
+          "heapMiB": 13.070541381835938,
+          "metalMiB": 0.453125,
+          "round": 37,
+          "rssMiB": 180.59375
+        },
+        {
+          "alive": {},
+          "footMiB": 120.59475708007812,
+          "heapMiB": 13.153793334960938,
+          "metalMiB": 0.453125,
+          "round": 38,
+          "rssMiB": 180.71875
+        },
+        {
+          "alive": {},
+          "footMiB": 136.28225708007812,
+          "heapMiB": 13.190505981445312,
+          "metalMiB": 0.453125,
+          "round": 39,
+          "rssMiB": 181.1875
+        },
+        {
+          "alive": {},
+          "footMiB": 120.68850708007812,
+          "heapMiB": 13.266754150390625,
+          "metalMiB": 0.453125,
+          "round": 40,
+          "rssMiB": 180.84375
+        },
+        {
+          "alive": {},
+          "footMiB": 120.65725708007812,
+          "heapMiB": 13.2828369140625,
+          "metalMiB": 0.453125,
+          "round": 41,
+          "rssMiB": 180.875
+        },
+        {
+          "alive": {},
+          "footMiB": 136.53225708007812,
+          "heapMiB": 13.397994995117188,
+          "metalMiB": 0.453125,
+          "round": 42,
+          "rssMiB": 181.5
+        },
+        {
+          "alive": {},
+          "footMiB": 120.70413208007812,
+          "heapMiB": 13.402130126953125,
+          "metalMiB": 0.453125,
+          "round": 43,
+          "rssMiB": 181.015625
+        },
+        {
+          "alive": {},
+          "footMiB": 136.76663208007812,
+          "heapMiB": 13.49249267578125,
+          "metalMiB": 0.453125,
+          "round": 44,
+          "rssMiB": 181.765625
+        },
+        {
+          "alive": {},
+          "footMiB": 136.67288208007812,
+          "heapMiB": 13.516464233398438,
+          "metalMiB": 0.453125,
+          "round": 45,
+          "rssMiB": 181.734375
+        },
+        {
+          "alive": {},
+          "footMiB": 121.12600708007812,
+          "heapMiB": 13.591476440429688,
+          "metalMiB": 0.453125,
+          "round": 46,
+          "rssMiB": 181.4375
+        },
+        {
+          "alive": {},
+          "footMiB": 136.82913208007812,
+          "heapMiB": 13.627700805664062,
+          "metalMiB": 0.453125,
+          "round": 47,
+          "rssMiB": 181.921875
+        },
+        {
+          "alive": {},
+          "footMiB": 121.23538208007812,
+          "heapMiB": 13.709213256835938,
+          "metalMiB": 0.453125,
+          "round": 48,
+          "rssMiB": 181.578125
+        },
+        {
+          "alive": {},
+          "footMiB": 121.18850708007812,
+          "heapMiB": 13.742752075195312,
+          "metalMiB": 0.453125,
+          "round": 49,
+          "rssMiB": 181.59375
+        },
+        {
+          "alive": {},
+          "footMiB": 137.71977996826172,
+          "heapMiB": 13.816299438476562,
+          "metalMiB": 0.453125,
+          "round": 50,
+          "rssMiB": 182.796875
+        },
+        {
+          "alive": {},
+          "footMiB": 121.87602996826172,
+          "heapMiB": 13.833541870117188,
+          "metalMiB": 0.453125,
+          "round": 51,
+          "rssMiB": 182.296875
+        },
+        {
+          "alive": {},
+          "footMiB": 122.06352996826172,
+          "heapMiB": 13.905563354492188,
+          "metalMiB": 0.453125,
+          "round": 52,
+          "rssMiB": 182.453125
+        },
+        {
+          "alive": {},
+          "footMiB": 137.76665496826172,
+          "heapMiB": 13.921783447265625,
+          "metalMiB": 0.453125,
+          "round": 53,
+          "rssMiB": 182.9375
+        },
+        {
+          "alive": {},
+          "footMiB": 122.18852996826172,
+          "heapMiB": 14.016738891601562,
+          "metalMiB": 0.453125,
+          "round": 54,
+          "rssMiB": 182.609375
+        },
+        {
+          "alive": {},
+          "footMiB": 122.14165496826172,
+          "heapMiB": 14.020553588867188,
+          "metalMiB": 0.453125,
+          "round": 55,
+          "rssMiB": 182.625
+        },
+        {
+          "alive": {},
+          "footMiB": 138.12602996826172,
+          "heapMiB": 14.107101440429688,
+          "metalMiB": 0.453125,
+          "round": 56,
+          "rssMiB": 183.296875
+        },
+        {
+          "alive": {},
+          "footMiB": 122.28227996826172,
+          "heapMiB": 14.120941162109375,
+          "metalMiB": 0.453125,
+          "round": 57,
+          "rssMiB": 182.796875
+        },
+        {
+          "alive": {},
+          "footMiB": 122.75102996826172,
+          "heapMiB": 14.20965576171875,
+          "metalMiB": 0.453125,
+          "round": 58,
+          "rssMiB": 183.234375
+        },
+        {
+          "alive": {},
+          "footMiB": 138.11040496826172,
+          "heapMiB": 14.2108154296875,
+          "metalMiB": 0.453125,
+          "round": 59,
+          "rssMiB": 183.375
+        },
+        {
+          "alive": {},
+          "footMiB": 122.50102996826172,
+          "heapMiB": 14.282577514648438,
+          "metalMiB": 0.453125,
+          "round": 60,
+          "rssMiB": 183.015625
+        },
+        {
+          "alive": {},
+          "footMiB": 122.23540496826172,
+          "heapMiB": 14.127212524414062,
+          "metalMiB": 0.453125,
+          "round": -1,
+          "rssMiB": 182.9375
+        }
+      ]
+    },
+    {
+      "case": "cancel",
+      "iterations": 30,
+      "exit": 0,
+      "complete": true,
+      "leakBlocks": 0,
+      "leakBytes": 0,
+      "samples": [
+        {
+          "alive": {},
+          "footMiB": 10.859992980957031,
+          "heapMiB": 2.0803680419921875,
+          "metalMiB": 0.078125,
+          "round": 0,
+          "rssMiB": 37.53125
+        },
+        {
+          "alive": {},
+          "footMiB": 831.23583984375,
+          "heapMiB": 796.3736877441406,
+          "metalMiB": 0.078125,
+          "round": 1,
+          "rssMiB": 876.921875
+        },
+        {
+          "alive": {},
+          "footMiB": 831.73583984375,
+          "heapMiB": 796.5423736572266,
+          "metalMiB": 0.078125,
+          "round": 2,
+          "rssMiB": 877.4375
+        },
+        {
+          "alive": {},
+          "footMiB": 831.82958984375,
+          "heapMiB": 796.5749053955078,
+          "metalMiB": 0.078125,
+          "round": 3,
+          "rssMiB": 877.546875
+        },
+        {
+          "alive": {},
+          "footMiB": 1005.1734771728516,
+          "heapMiB": 7.9083251953125,
+          "metalMiB": 0.078125,
+          "round": 4,
+          "rssMiB": 1051.015625
+        },
+        {
+          "alive": {},
+          "footMiB": 1005.2047271728516,
+          "heapMiB": 796.6356353759766,
+          "metalMiB": 0.078125,
+          "round": 5,
+          "rssMiB": 1051.0625
+        },
+        {
+          "alive": {},
+          "footMiB": 1005.2516021728516,
+          "heapMiB": 796.6712646484375,
+          "metalMiB": 0.078125,
+          "round": 6,
+          "rssMiB": 1051.140625
+        },
+        {
+          "alive": {},
+          "footMiB": 1005.2828521728516,
+          "heapMiB": 971.6098022460938,
+          "metalMiB": 0.078125,
+          "round": 7,
+          "rssMiB": 1051.1875
+        },
+        {
+          "alive": {},
+          "footMiB": 1005.3141021728516,
+          "heapMiB": 796.6968231201172,
+          "metalMiB": 0.078125,
+          "round": 8,
+          "rssMiB": 1051.234375
+        },
+        {
+          "alive": {},
+          "footMiB": 1005.3297271728516,
+          "heapMiB": 796.7357025146484,
+          "metalMiB": 0.078125,
+          "round": 9,
+          "rssMiB": 1051.265625
+        },
+        {
+          "alive": {},
+          "footMiB": 1005.3453521728516,
+          "heapMiB": 971.6793670654297,
+          "metalMiB": 0.078125,
+          "round": 10,
+          "rssMiB": 1051.296875
+        },
+        {
+          "alive": {},
+          "footMiB": 1005.3609771728516,
+          "heapMiB": 8.078811645507812,
+          "metalMiB": 0.078125,
+          "round": 11,
+          "rssMiB": 1051.328125
+        },
+        {
+          "alive": {},
+          "footMiB": 1005.4234771728516,
+          "heapMiB": 796.8294372558594,
+          "metalMiB": 0.078125,
+          "round": 12,
+          "rssMiB": 1051.40625
+        },
+        {
+          "alive": {},
+          "footMiB": 1005.4703521728516,
+          "heapMiB": 796.8337249755859,
+          "metalMiB": 0.078125,
+          "round": 13,
+          "rssMiB": 1051.46875
+        },
+        {
+          "alive": {},
+          "footMiB": 1005.4859771728516,
+          "heapMiB": 971.7914581298828,
+          "metalMiB": 0.078125,
+          "round": 14,
+          "rssMiB": 1051.5
+        },
+        {
+          "alive": {},
+          "footMiB": 1005.3922271728516,
+          "heapMiB": 796.8609008789062,
+          "metalMiB": 0.078125,
+          "round": 15,
+          "rssMiB": 1051.421875
+        },
+        {
+          "alive": {},
+          "footMiB": 1005.3766021728516,
+          "heapMiB": 796.8691253662109,
+          "metalMiB": 0.078125,
+          "round": 16,
+          "rssMiB": 1051.4375
+        },
+        {
+          "alive": {},
+          "footMiB": 1005.4234771728516,
+          "heapMiB": 971.8223571777344,
+          "metalMiB": 0.078125,
+          "round": 17,
+          "rssMiB": 1051.5
+        },
+        {
+          "alive": {},
+          "footMiB": 1005.4703521728516,
+          "heapMiB": 8.222366333007812,
+          "metalMiB": 0.078125,
+          "round": 18,
+          "rssMiB": 1051.5625
+        },
+        {
+          "alive": {},
+          "footMiB": 1005.4859771728516,
+          "heapMiB": 796.9534454345703,
+          "metalMiB": 0.078125,
+          "round": 19,
+          "rssMiB": 1051.59375
+        },
+        {
+          "alive": {},
+          "footMiB": 1005.4859771728516,
+          "heapMiB": 796.9781188964844,
+          "metalMiB": 0.078125,
+          "round": 20,
+          "rssMiB": 1051.609375
+        },
+        {
+          "alive": {},
+          "footMiB": 1005.5172271728516,
+          "heapMiB": 971.9208526611328,
+          "metalMiB": 0.078125,
+          "round": 21,
+          "rssMiB": 1051.65625
+        },
+        {
+          "alive": {},
+          "footMiB": 1005.5328521728516,
+          "heapMiB": 797.0229187011719,
+          "metalMiB": 0.078125,
+          "round": 22,
+          "rssMiB": 1051.6875
+        },
+        {
+          "alive": {},
+          "footMiB": 1005.5328521728516,
+          "heapMiB": 797.0585479736328,
+          "metalMiB": 0.078125,
+          "round": 23,
+          "rssMiB": 1051.75
+        },
+        {
+          "alive": {},
+          "footMiB": 1005.5797271728516,
+          "heapMiB": 972.0032043457031,
+          "metalMiB": 0.078125,
+          "round": 24,
+          "rssMiB": 1051.8125
+        },
+        {
+          "alive": {},
+          "footMiB": 1005.6109771728516,
+          "heapMiB": 8.402801513671875,
+          "metalMiB": 0.078125,
+          "round": 25,
+          "rssMiB": 1051.875
+        },
+        {
+          "alive": {},
+          "footMiB": 1005.6578521728516,
+          "heapMiB": 797.1386260986328,
+          "metalMiB": 0.078125,
+          "round": 26,
+          "rssMiB": 1051.9375
+        },
+        {
+          "alive": {},
+          "footMiB": 1005.6891021728516,
+          "heapMiB": 797.1591491699219,
+          "metalMiB": 0.078125,
+          "round": 27,
+          "rssMiB": 1051.984375
+        },
+        {
+          "alive": {},
+          "footMiB": 1005.7203521728516,
+          "heapMiB": 972.0872192382812,
+          "metalMiB": 0.078125,
+          "round": 28,
+          "rssMiB": 1052.03125
+        },
+        {
+          "alive": {},
+          "footMiB": 1005.7516021728516,
+          "heapMiB": 797.2034759521484,
+          "metalMiB": 0.078125,
+          "round": 29,
+          "rssMiB": 1052.078125
+        },
+        {
+          "alive": {},
+          "footMiB": 1005.7516021728516,
+          "heapMiB": 797.2275848388672,
+          "metalMiB": 0.078125,
+          "round": 30,
+          "rssMiB": 1052.09375
+        },
+        {
+          "alive": {},
+          "footMiB": 1006.9391021728516,
+          "heapMiB": 8.40911865234375,
+          "metalMiB": 0.078125,
+          "round": -1,
+          "rssMiB": 1053.671875
+        }
+      ]
+    },
+    {
+      "case": "preview",
+      "iterations": 40,
+      "exit": 0,
+      "complete": true,
+      "leakBlocks": 0,
+      "leakBytes": 0,
+      "samples": [
+        {
+          "alive": {},
+          "footMiB": 13.859992980957031,
+          "heapMiB": 2.0791473388671875,
+          "metalMiB": 0.078125,
+          "round": 0,
+          "rssMiB": 40.53125
+        },
+        {
+          "alive": {},
+          "footMiB": 15.641311645507812,
+          "heapMiB": 2.402313232421875,
+          "metalMiB": 0.078125,
+          "round": 1,
+          "rssMiB": 45.375
+        },
+        {
+          "alive": {},
+          "footMiB": 21.453834533691406,
+          "heapMiB": 2.452423095703125,
+          "metalMiB": 0.078125,
+          "round": 2,
+          "rssMiB": 52.1875
+        },
+        {
+          "alive": {},
+          "footMiB": 21.563209533691406,
+          "heapMiB": 2.4629058837890625,
+          "metalMiB": 0.078125,
+          "round": 3,
+          "rssMiB": 52.296875
+        },
+        {
+          "alive": {},
+          "footMiB": 22.906959533691406,
+          "heapMiB": 2.472442626953125,
+          "metalMiB": 0.078125,
+          "round": 4,
+          "rssMiB": 53.640625
+        },
+        {
+          "alive": {},
+          "footMiB": 22.938209533691406,
+          "heapMiB": 2.4815521240234375,
+          "metalMiB": 0.078125,
+          "round": 5,
+          "rssMiB": 53.671875
+        },
+        {
+          "alive": {},
+          "footMiB": 22.953834533691406,
+          "heapMiB": 2.488616943359375,
+          "metalMiB": 0.078125,
+          "round": 6,
+          "rssMiB": 53.6875
+        },
+        {
+          "alive": {},
+          "footMiB": 22.953834533691406,
+          "heapMiB": 2.4947662353515625,
+          "metalMiB": 0.078125,
+          "round": 7,
+          "rssMiB": 53.6875
+        },
+        {
+          "alive": {},
+          "footMiB": 22.969459533691406,
+          "heapMiB": 2.504302978515625,
+          "metalMiB": 0.078125,
+          "round": 8,
+          "rssMiB": 53.703125
+        },
+        {
+          "alive": {},
+          "footMiB": 22.969459533691406,
+          "heapMiB": 2.510528564453125,
+          "metalMiB": 0.078125,
+          "round": 9,
+          "rssMiB": 53.703125
+        },
+        {
+          "alive": {},
+          "footMiB": 22.969459533691406,
+          "heapMiB": 2.5171356201171875,
+          "metalMiB": 0.078125,
+          "round": 10,
+          "rssMiB": 53.703125
+        },
+        {
+          "alive": {},
+          "footMiB": 22.985084533691406,
+          "heapMiB": 2.523284912109375,
+          "metalMiB": 0.078125,
+          "round": 11,
+          "rssMiB": 53.71875
+        },
+        {
+          "alive": {},
+          "footMiB": 23.000709533691406,
+          "heapMiB": 2.5298919677734375,
+          "metalMiB": 0.078125,
+          "round": 12,
+          "rssMiB": 53.734375
+        },
+        {
+          "alive": {},
+          "footMiB": 23.000709533691406,
+          "heapMiB": 2.536041259765625,
+          "metalMiB": 0.078125,
+          "round": 13,
+          "rssMiB": 53.734375
+        },
+        {
+          "alive": {},
+          "footMiB": 23.000709533691406,
+          "heapMiB": 2.5457305908203125,
+          "metalMiB": 0.078125,
+          "round": 14,
+          "rssMiB": 53.734375
+        },
+        {
+          "alive": {},
+          "footMiB": 23.016334533691406,
+          "heapMiB": 2.5518798828125,
+          "metalMiB": 0.078125,
+          "round": 15,
+          "rssMiB": 53.75
+        },
+        {
+          "alive": {},
+          "footMiB": 23.016334533691406,
+          "heapMiB": 2.5584869384765625,
+          "metalMiB": 0.078125,
+          "round": 16,
+          "rssMiB": 53.75
+        },
+        {
+          "alive": {},
+          "footMiB": 23.016334533691406,
+          "heapMiB": 2.56463623046875,
+          "metalMiB": 0.078125,
+          "round": 17,
+          "rssMiB": 53.75
+        },
+        {
+          "alive": {},
+          "footMiB": 23.031959533691406,
+          "heapMiB": 2.5712432861328125,
+          "metalMiB": 0.078125,
+          "round": 18,
+          "rssMiB": 53.765625
+        },
+        {
+          "alive": {},
+          "footMiB": 23.031959533691406,
+          "heapMiB": 2.58013916015625,
+          "metalMiB": 0.078125,
+          "round": 19,
+          "rssMiB": 53.765625
+        },
+        {
+          "alive": {},
+          "footMiB": 23.031959533691406,
+          "heapMiB": 2.5867462158203125,
+          "metalMiB": 0.078125,
+          "round": 20,
+          "rssMiB": 53.765625
+        },
+        {
+          "alive": {},
+          "footMiB": 23.047584533691406,
+          "heapMiB": 2.5928955078125,
+          "metalMiB": 0.078125,
+          "round": 21,
+          "rssMiB": 53.78125
+        },
+        {
+          "alive": {},
+          "footMiB": 23.047584533691406,
+          "heapMiB": 2.5993499755859375,
+          "metalMiB": 0.078125,
+          "round": 22,
+          "rssMiB": 53.78125
+        },
+        {
+          "alive": {},
+          "footMiB": 23.047584533691406,
+          "heapMiB": 2.605499267578125,
+          "metalMiB": 0.078125,
+          "round": 23,
+          "rssMiB": 53.78125
+        },
+        {
+          "alive": {},
+          "footMiB": 23.078834533691406,
+          "heapMiB": 2.6119537353515625,
+          "metalMiB": 0.078125,
+          "round": 24,
+          "rssMiB": 53.8125
+        },
+        {
+          "alive": {},
+          "footMiB": 23.078834533691406,
+          "heapMiB": 2.61810302734375,
+          "metalMiB": 0.078125,
+          "round": 25,
+          "rssMiB": 53.8125
+        },
+        {
+          "alive": {},
+          "footMiB": 23.078834533691406,
+          "heapMiB": 2.624786376953125,
+          "metalMiB": 0.078125,
+          "round": 26,
+          "rssMiB": 53.8125
+        },
+        {
+          "alive": {},
+          "footMiB": 23.094459533691406,
+          "heapMiB": 2.6309356689453125,
+          "metalMiB": 0.078125,
+          "round": 27,
+          "rssMiB": 53.828125
+        },
+        {
+          "alive": {},
+          "footMiB": 23.094459533691406,
+          "heapMiB": 2.63739013671875,
+          "metalMiB": 0.078125,
+          "round": 28,
+          "rssMiB": 53.828125
+        },
+        {
+          "alive": {},
+          "footMiB": 23.094459533691406,
+          "heapMiB": 2.6435394287109375,
+          "metalMiB": 0.078125,
+          "round": 29,
+          "rssMiB": 53.828125
+        },
+        {
+          "alive": {},
+          "footMiB": 23.110084533691406,
+          "heapMiB": 2.649993896484375,
+          "metalMiB": 0.078125,
+          "round": 30,
+          "rssMiB": 53.84375
+        },
+        {
+          "alive": {},
+          "footMiB": 23.110084533691406,
+          "heapMiB": 2.6561431884765625,
+          "metalMiB": 0.078125,
+          "round": 31,
+          "rssMiB": 53.84375
+        },
+        {
+          "alive": {},
+          "footMiB": 23.110084533691406,
+          "heapMiB": 2.66552734375,
+          "metalMiB": 0.078125,
+          "round": 32,
+          "rssMiB": 53.84375
+        },
+        {
+          "alive": {},
+          "footMiB": 23.141334533691406,
+          "heapMiB": 2.6716766357421875,
+          "metalMiB": 0.078125,
+          "round": 33,
+          "rssMiB": 53.875
+        },
+        {
+          "alive": {},
+          "footMiB": 23.141334533691406,
+          "heapMiB": 2.678131103515625,
+          "metalMiB": 0.078125,
+          "round": 34,
+          "rssMiB": 53.875
+        },
+        {
+          "alive": {},
+          "footMiB": 23.141334533691406,
+          "heapMiB": 2.6842803955078125,
+          "metalMiB": 0.078125,
+          "round": 35,
+          "rssMiB": 53.875
+        },
+        {
+          "alive": {},
+          "footMiB": 23.156959533691406,
+          "heapMiB": 2.690887451171875,
+          "metalMiB": 0.078125,
+          "round": 36,
+          "rssMiB": 53.890625
+        },
+        {
+          "alive": {},
+          "footMiB": 23.156959533691406,
+          "heapMiB": 2.6970367431640625,
+          "metalMiB": 0.078125,
+          "round": 37,
+          "rssMiB": 53.890625
+        },
+        {
+          "alive": {},
+          "footMiB": 23.156959533691406,
+          "heapMiB": 2.703643798828125,
+          "metalMiB": 0.078125,
+          "round": 38,
+          "rssMiB": 53.890625
+        },
+        {
+          "alive": {},
+          "footMiB": 23.156959533691406,
+          "heapMiB": 2.709381103515625,
+          "metalMiB": 0.078125,
+          "round": 39,
+          "rssMiB": 53.890625
+        },
+        {
+          "alive": {},
+          "footMiB": 23.172584533691406,
+          "heapMiB": 2.7159881591796875,
+          "metalMiB": 0.078125,
+          "round": 40,
+          "rssMiB": 53.90625
+        },
+        {
+          "alive": {},
+          "footMiB": 23.172584533691406,
+          "heapMiB": 2.7214813232421875,
+          "metalMiB": 0.078125,
+          "round": -1,
+          "rssMiB": 53.90625
+        }
+      ]
+    },
+    {
+      "case": "large",
+      "iterations": 5,
+      "exit": 0,
+      "complete": true,
+      "leakBlocks": 0,
+      "leakBytes": 0,
+      "samples": [
+        {
+          "alive": {},
+          "footMiB": 13.891265869140625,
+          "heapMiB": 2.0752105712890625,
+          "metalMiB": 0.078125,
+          "round": 0,
+          "rssMiB": 40.546875
+        },
+        {
+          "alive": {},
+          "footMiB": 1677.9243240356445,
+          "heapMiB": 10.1136474609375,
+          "metalMiB": 0.90625,
+          "round": 1,
+          "rssMiB": 2014.9375
+        },
+        {
+          "alive": {},
+          "footMiB": 1531.5180969238281,
+          "heapMiB": 10.3966064453125,
+          "metalMiB": 0.453125,
+          "round": 2,
+          "rssMiB": 2134.78125
+        },
+        {
+          "alive": {},
+          "footMiB": 1971.018165588379,
+          "heapMiB": 10.620468139648438,
+          "metalMiB": 0.453125,
+          "round": 3,
+          "rssMiB": 2269.90625
+        },
+        {
+          "alive": {},
+          "footMiB": 1746.9242782592773,
+          "heapMiB": 10.765869140625,
+          "metalMiB": 0.453125,
+          "round": 4,
+          "rssMiB": 2044.46875
+        },
+        {
+          "alive": {},
+          "footMiB": 2265.080711364746,
+          "heapMiB": 10.856216430664062,
+          "metalMiB": 0.453125,
+          "round": 5,
+          "rssMiB": 2255.8125
+        },
+        {
+          "alive": {},
+          "footMiB": 2023.6899490356445,
+          "heapMiB": 10.664230346679688,
+          "metalMiB": 0.453125,
+          "round": -1,
+          "rssMiB": 2030.171875
+        }
+      ]
+    }
+  ],
+  "installedApp": {
+    "renderedSTL": true,
+    "leakBlocks": 0,
+    "leakBytes": 0
+  },
+  "largeDocumentWithoutMallocStackLogging": {
+    "samples": [
+      {
+        "alive": {},
+        "footMiB": 8.281936645507812,
+        "heapMiB": 1.860198974609375,
+        "metalMiB": 0.078125,
+        "round": 0,
+        "rssMiB": 34.96875
+      },
+      {
+        "alive": {},
+        "footMiB": 1432.9085159301758,
+        "heapMiB": 8.671661376953125,
+        "metalMiB": 0.90625,
+        "round": 1,
+        "rssMiB": 1722.890625
+      },
+      {
+        "alive": {},
+        "footMiB": 1368.2679138183594,
+        "heapMiB": 8.724609375,
+        "metalMiB": 0.453125,
+        "round": 2,
+        "rssMiB": 1770.53125
+      },
+      {
+        "alive": {},
+        "footMiB": 1510.5179824829102,
+        "heapMiB": 8.958358764648438,
+        "metalMiB": 0.453125,
+        "round": 3,
+        "rssMiB": 1906.03125
+      },
+      {
+        "alive": {},
+        "footMiB": 1745.3462448120117,
+        "heapMiB": 9.066131591796875,
+        "metalMiB": 0.453125,
+        "round": 4,
+        "rssMiB": 2132.078125
+      },
+      {
+        "alive": {},
+        "footMiB": 1510.9711074829102,
+        "heapMiB": 9.177734375,
+        "metalMiB": 0.453125,
+        "round": 5,
+        "rssMiB": 1906.609375
+      },
+      {
+        "alive": {},
+        "footMiB": 1504.0648574829102,
+        "heapMiB": 9.035064697265625,
+        "metalMiB": 0.453125,
+        "round": -1,
+        "rssMiB": 1906.515625
+      },
+      {
+        "alive": {},
+        "footMiB": 1504.0492324829102,
+        "heapMiB": 9.007186889648438,
+        "metalMiB": 0.453125,
+        "round": -10,
+        "rssMiB": 1906.453125
+      },
+      {
+        "alive": {},
+        "footMiB": 1504.0492324829102,
+        "heapMiB": 9.011459350585938,
+        "metalMiB": 0.453125,
+        "round": -30,
+        "rssMiB": 1906.453125
+      },
+      {
+        "alive": {},
+        "footMiB": 1504.0492324829102,
+        "heapMiB": 9.015731811523438,
+        "metalMiB": 0.453125,
+        "round": -31,
+        "rssMiB": 1906.453125
+      }
+    ],
+    "allocatorReportedReliefBytes": 0
+  }
+}

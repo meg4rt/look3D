@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <title>look3D — Aperture block</title>
+  <defs>
+    <linearGradient id="tile" x2="0.85" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#364462"/><stop offset=".48" stop-color="#202a43"/><stop offset="1" stop-color="#111728"/></linearGradient>
+    <linearGradient id="lid" x1="0" y1="0" x2="1" y2=".9"><stop stop-color="#f4f4ff"/><stop offset=".6" stop-color="#d0d5ff"/><stop offset="1" stop-color="#a8b7ff"/></linearGradient>
+    <linearGradient id="front" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#b4c0ff"/><stop offset=".5" stop-color="#91a3fb"/><stop offset="1" stop-color="#7182dc"/></linearGradient>
+    <linearGradient id="side" x1="0" y1=".2" x2="1" y2="1"><stop stop-color="#7482d5"/><stop offset=".5" stop-color="#5769b7"/><stop offset="1" stop-color="#404f97"/></linearGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2=".7" y2="1"><stop stop-color="#fff1ce"/><stop offset=".32" stop-color="#ffce84"/><stop offset=".68" stop-color="#ffae52"/><stop offset="1" stop-color="#fa8f3a"/></linearGradient>
+    <linearGradient id="well" x2=".9" y2="1"><stop stop-color="#763f28"/><stop offset=".58" stop-color="#bd682e"/><stop offset="1" stop-color="#ffc676"/></linearGradient>
+    <radialGradient id="glass" cx=".63" cy=".62" r=".78"><stop stop-color="#506797"/><stop offset=".75" stop-color="#293856"/><stop offset="1" stop-color="#192338"/></radialGradient>
+    <clipPath id="bore"><circle cx="50" cy="50" r="24"/></clipPath>
+  </defs>
+  <rect x="76" y="85" width="872" height="866" rx="193" fill="#111728" opacity=".2"/>
+  <rect x="76" y="76" width="872" height="872" rx="193" fill="url(#tile)"/>
+  <rect x="79" y="79" width="866" height="866" rx="190" fill="none" stroke="#c0d0ff" stroke-opacity=".13" stroke-width="4"/>
+  <path d="M232 644 494 487Q511 477 528 487L804 644Q819 654 801 665L530 826Q510 837 493 827L232 670Q211 656 232 644Z" fill="#0b1020" opacity=".32"/>
+  <!-- Three chamfered faces share the same projecting corner. -->
+  <path d="M226 376 506 215Q512 212 520 216L798 376Q809 381 809 394V635Q809 650 794 659L525 815Q512 823 497 815L231 660Q215 651 215 635V396Q215 382 226 376Z" fill="#7181cf"/>
+  <path d="M216 389 512 550V819Q505 819 496 814L232 662Q215 652 215 636V396Z" fill="url(#front)"/>
+  <path d="M512 550 807 386Q809 391 809 397V636Q809 651 794 659L527 814Q518 819 512 819Z" fill="url(#side)"/>
+  <path d="m225 377 274-158q13-8 26 0l272 157q16 9 1 18L524 552q-12 7-25-1L225 394q-15-9 0-17Z" fill="url(#lid)"/>
+  <path d="M222 392 500 552Q512 559 524 552L802 391" fill="none" stroke="#e6ebff" stroke-opacity=".68" stroke-width="4"/>
+  <path d="M512 557V812" fill="none" stroke="#c6ceff" stroke-opacity=".48" stroke-width="4"/>
+  <!-- An inset annular lens lies in the plane of the near face. -->
+  <g transform="matrix(2.96 1.71 0 2.62 216 389)">
+    <circle cx="50" cy="51" r="35.8" fill="#424e96"/>
+    <circle cx="50" cy="50" r="35" fill="url(#metal)"/>
+    <circle cx="50" cy="50" r="24" fill="url(#well)"/>
+    <g clip-path="url(#bore)"><circle cx="56" cy="55" r="21.5" fill="url(#glass)"/></g>
+    <path d="M20 43A31 31 0 0 1 44 20" fill="none" stroke="#ffefcc" stroke-width="1.6" stroke-linecap="round"/>
+  </g>
+</svg>

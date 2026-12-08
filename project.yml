@@ -1,0 +1,68 @@
+name: look3D
+options:
+  deploymentTarget:
+    macOS: '14.0'
+settings:
+  base:
+    ARCHS: arm64
+    MACOSX_DEPLOYMENT_TARGET: '14.0'
+    SWIFT_VERSION: '5.0'
+    CODE_SIGN_IDENTITY: '-'
+    CODE_SIGN_STYLE: Manual
+    CLANG_CXX_LANGUAGE_STANDARD: c++17
+    SWIFT_OBJC_BRIDGING_HEADER: Core/Bridge.h
+    HEADER_SEARCH_PATHS: ['$(SRCROOT)/Core', '$(SRCROOT)/Vendor/occt/include/opencascade', '$(SRCROOT)/Vendor/lib3mf-2.5.0-Darwin/include/Bindings/Cpp']
+    LIBRARY_SEARCH_PATHS: ['$(SRCROOT)/Vendor/occt/lib', '$(SRCROOT)/Vendor/lib3mf-2.5.0-Darwin/lib']
+    OTHER_LDFLAGS: ['-lc++', '-lz', '-lTKDESTEP', '-lTKDESTL', '-lTKXCAF', '-lTKMesh', '-lTKBRep', '-lTKTopAlgo', '-lTKLCAF', '-lTKCAF', '-lTKMath', '-lTKernel', '-l3mf']
+    ENABLE_USER_SCRIPT_SANDBOXING: NO
+    ENABLE_HARDENED_RUNTIME: NO
+targets:
+  look3D:
+    platform: macOS
+    type: application
+    sources: [App, Core, Viewport, Licenses]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: local.formviewer.app
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        INFOPLIST_FILE: App/Info.plist
+        CODE_SIGN_ENTITLEMENTS: App/App.entitlements
+        LD_RUNPATH_SEARCH_PATHS: ['@executable_path/../Frameworks']
+    dependencies:
+      - target: PreviewExtension
+        embed: true
+    postBuildScripts:
+      - name: Embed native libraries
+        script: '"$SRCROOT/Scripts/embed.sh"'
+        basedOnDependencyAnalysis: false
+  PreviewExtension:
+    platform: macOS
+    type: app-extension
+    sources: [Extension, Core, Viewport]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: local.formviewer.app.preview
+        INFOPLIST_FILE: Extension/Info.plist
+        CODE_SIGN_ENTITLEMENTS: Extension/Preview.entitlements
+        LD_RUNPATH_SEARCH_PATHS: ['@executable_path/../../../../Frameworks']
+        SKIP_INSTALL: YES
+  ViewerUITests:
+    platform: macOS
+    type: bundle.ui-testing
+    sources: [UITests]
+    dependencies:
+      - target: look3D
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: local.formviewer.uitests
+        GENERATE_INFOPLIST_FILE: YES
+        TEST_TARGET_NAME: look3D
+        SWIFT_OBJC_BRIDGING_HEADER: ''
+        OTHER_LDFLAGS: ''
+schemes:
+  look3D:
+    build:
+      targets:
+        look3D: all
+    test:
+      targets: [ViewerUITests]

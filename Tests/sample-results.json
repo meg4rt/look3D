@@ -1,0 +1,1266 @@
+[
+  {
+    "file": "04-铺满-47.3mf",
+    "roots": 47,
+    "nodes": 94,
+    "meshes": 47,
+    "triangles": 108288,
+    "seconds": 0.051931,
+    "peakMiB": 24,
+    "dimensions": [
+      246.725,
+      226.585,
+      27.0
+    ]
+  },
+  {
+    "file": "200x240.3mf",
+    "roots": 2,
+    "nodes": 4,
+    "meshes": 2,
+    "triangles": 27584,
+    "seconds": 0.0171822,
+    "peakMiB": 20,
+    "dimensions": [
+      547.2,
+      200.0,
+      5.0
+    ]
+  },
+  {
+    "file": "3-key-keyboard-with-encoder v7.step",
+    "roots": 1,
+    "nodes": 1,
+    "meshes": 1,
+    "triangles": 19468,
+    "seconds": 0.186623,
+    "peakMiB": 77,
+    "dimensions": [
+      63.0,
+      53.0,
+      20.0
+    ]
+  },
+  {
+    "file": "5mm+v251031.3mf",
+    "roots": 12,
+    "nodes": 24,
+    "meshes": 1,
+    "triangles": 16920,
+    "seconds": 0.00744708,
+    "peakMiB": 18,
+    "dimensions": [
+      94.4219,
+      79.4139,
+      12.2
+    ]
+  },
+  {
+    "file": "Aquarium Scraper.3mf",
+    "roots": 5,
+    "nodes": 10,
+    "meshes": 5,
+    "triangles": 42330,
+    "seconds": 0.0261245,
+    "peakMiB": 22,
+    "dimensions": [
+      176.56,
+      473.952,
+      26.831
+    ]
+  },
+  {
+    "file": "Automatic Drip Plant Waterer(4).3mf",
+    "roots": 2,
+    "nodes": 4,
+    "meshes": 2,
+    "triangles": 97854,
+    "seconds": 0.0503334,
+    "peakMiB": 30,
+    "dimensions": [
+      68.1985,
+      71.8526,
+      121.0
+    ]
+  },
+  {
+    "file": "BRANCH.shapr.3mf",
+    "roots": 2,
+    "nodes": 5,
+    "meshes": 3,
+    "triangles": 340666,
+    "seconds": 0.193253,
+    "peakMiB": 73,
+    "dimensions": [
+      465.086,
+      110.511,
+      157.608
+    ]
+  },
+  {
+    "file": "Baumtopf.3mf",
+    "roots": 1,
+    "nodes": 5,
+    "meshes": 4,
+    "triangles": 428662,
+    "seconds": 0.221969,
+    "peakMiB": 83,
+    "dimensions": [
+      169.695,
+      153.968,
+      206.573
+    ]
+  },
+  {
+    "file": "Coins Planter 3mf.3mf",
+    "roots": 2,
+    "nodes": 4,
+    "meshes": 2,
+    "triangles": 218818,
+    "seconds": 0.107462,
+    "peakMiB": 48,
+    "dimensions": [
+      488.204,
+      181.015,
+      125.0
+    ]
+  },
+  {
+    "file": "Document-SOLID-1.3mf",
+    "roots": 2,
+    "nodes": 4,
+    "meshes": 2,
+    "triangles": 175596,
+    "seconds": 0.0948061,
+    "peakMiB": 44,
+    "dimensions": [
+      336.0,
+      80.0,
+      40.0
+    ]
+  },
+  {
+    "file": "Document_1.3mf",
+    "roots": 2,
+    "nodes": 4,
+    "meshes": 2,
+    "triangles": 146394,
+    "seconds": 0.077437,
+    "peakMiB": 38,
+    "dimensions": [
+      547.909,
+      138.083,
+      40.0
+    ]
+  },
+  {
+    "file": "Foldable XL.3mf",
+    "roots": 1,
+    "nodes": 4,
+    "meshes": 3,
+    "triangles": 61488,
+    "seconds": 0.0336478,
+    "peakMiB": 24,
+    "dimensions": [
+      229.28,
+      229.989,
+      12.0
+    ]
+  },
+  {
+    "file": "Hogwarts.3mf",
+    "roots": 1,
+    "nodes": 2,
+    "meshes": 1,
+    "triangles": 1128012,
+    "seconds": 0.54823,
+    "peakMiB": 190,
+    "dimensions": [
+      197.263,
+      182.325,
+      102.324
+    ]
+  },
+  {
+    "file": "Impossible Laptop Stand v2 No Rubber Feet.3mf",
+    "roots": 2,
+    "nodes": 4,
+    "meshes": 2,
+    "triangles": 25796,
+    "seconds": 0.016344,
+    "peakMiB": 20,
+    "dimensions": [
+      192.025,
+      890.303,
+      120.0
+    ]
+  },
+  {
+    "file": "Komplett set.gcode.3mf",
+    "roots": 6,
+    "nodes": 14,
+    "meshes": 8,
+    "triangles": 263898,
+    "seconds": 0.129022,
+    "peakMiB": 32,
+    "dimensions": [
+      102.272,
+      106.484,
+      110.0
+    ]
+  },
+  {
+    "file": "SINK DRAIN 80.3mf",
+    "roots": 1,
+    "nodes": 2,
+    "meshes": 1,
+    "triangles": 101778,
+    "seconds": 0.050959,
+    "peakMiB": 30,
+    "dimensions": [
+      110.0,
+      109.997,
+      53.0
+    ]
+  },
+  {
+    "file": "Serenity Vase f.3mf",
+    "roots": 1,
+    "nodes": 2,
+    "meshes": 1,
+    "triangles": 242620,
+    "seconds": 0.123499,
+    "peakMiB": 52,
+    "dimensions": [
+      77.5722,
+      77.5722,
+      160.0
+    ]
+  },
+  {
+    "file": "Socks Dryer X1.3mf",
+    "roots": 1,
+    "nodes": 2,
+    "meshes": 1,
+    "triangles": 1702988,
+    "seconds": 0.774132,
+    "peakMiB": 280,
+    "dimensions": [
+      207.383,
+      207.383,
+      5.8
+    ]
+  },
+  {
+    "file": "Table side data cable clamp2.3mf",
+    "roots": 2,
+    "nodes": 5,
+    "meshes": 3,
+    "triangles": 15402,
+    "seconds": 0.0117921,
+    "peakMiB": 19,
+    "dimensions": [
+      51.2228,
+      139.676,
+      65.6597
+    ]
+  },
+  {
+    "file": "Vaso.3mf",
+    "roots": 1,
+    "nodes": 2,
+    "meshes": 1,
+    "triangles": 15324,
+    "seconds": 0.0134927,
+    "peakMiB": 19,
+    "dimensions": [
+      80.0,
+      80.0,
+      63.5896
+    ]
+  },
+  {
+    "file": "Vaso_interno_LECA.3mf",
+    "roots": 1,
+    "nodes": 2,
+    "meshes": 1,
+    "triangles": 14686,
+    "seconds": 0.0125256,
+    "peakMiB": 19,
+    "dimensions": [
+      54.4,
+      54.3841,
+      56.9
+    ]
+  },
+  {
+    "file": "Vortex Fruit Washer Cap.3mf",
+    "roots": 2,
+    "nodes": 4,
+    "meshes": 2,
+    "triangles": 288628,
+    "seconds": 0.147615,
+    "peakMiB": 58,
+    "dimensions": [
+      336.843,
+      34.9619,
+      16.6045
+    ]
+  },
+  {
+    "file": "Vortex Fruit Washer L W Support Easy.3mf",
+    "roots": 1,
+    "nodes": 3,
+    "meshes": 2,
+    "triangles": 763490,
+    "seconds": 0.365384,
+    "peakMiB": 135,
+    "dimensions": [
+      215.044,
+      189.977,
+      80.3237
+    ]
+  },
+  {
+    "file": "Vortex Fruit Washer L.3mf",
+    "roots": 1,
+    "nodes": 3,
+    "meshes": 2,
+    "triangles": 763490,
+    "seconds": 0.364234,
+    "peakMiB": 134,
+    "dimensions": [
+      215.044,
+      189.977,
+      80.3237
+    ]
+  },
+  {
+    "file": "[FZai]-桌面86底盒（标准）.3mf",
+    "roots": 4,
+    "nodes": 8,
+    "meshes": 3,
+    "triangles": 20172,
+    "seconds": 0.0137411,
+    "peakMiB": 19,
+    "dimensions": [
+      170.0,
+      238.301,
+      56.2839
+    ]
+  },
+  {
+    "file": "bambu_lab_printable_blocker.stl",
+    "roots": 1,
+    "nodes": 1,
+    "meshes": 1,
+    "triangles": 360,
+    "seconds": 0.000425958,
+    "peakMiB": 14,
+    "dimensions": [
+      19.2222,
+      7.74762,
+      9.5
+    ]
+  },
+  {
+    "file": "lighthouse on the rocks miniature(2).3mf",
+    "roots": 1,
+    "nodes": 2,
+    "meshes": 1,
+    "triangles": 370432,
+    "seconds": 0.181631,
+    "peakMiB": 74,
+    "dimensions": [
+      94.4179,
+      94.3835,
+      75.0
+    ]
+  },
+  {
+    "file": "lighthouse on the rocks miniature.3mf",
+    "roots": 1,
+    "nodes": 2,
+    "meshes": 1,
+    "triangles": 370432,
+    "seconds": 0.202745,
+    "peakMiB": 74,
+    "dimensions": [
+      94.4179,
+      94.3835,
+      75.0
+    ]
+  },
+  {
+    "file": "m4螺丝.3mf",
+    "roots": 2,
+    "nodes": 4,
+    "meshes": 2,
+    "triangles": 46988,
+    "seconds": 0.0260363,
+    "peakMiB": 22,
+    "dimensions": [
+      47.0848,
+      32.4784,
+      32.8
+    ]
+  },
+  {
+    "file": "potter.3mf",
+    "roots": 1,
+    "nodes": 2,
+    "meshes": 1,
+    "triangles": 772468,
+    "seconds": 0.381578,
+    "peakMiB": 135,
+    "dimensions": [
+      171.717,
+      170.578,
+      102.336
+    ]
+  },
+  {
+    "file": "rose complete.3mf",
+    "roots": 6,
+    "nodes": 12,
+    "meshes": 6,
+    "triangles": 11816268,
+    "seconds": 5.58376,
+    "peakMiB": 1862,
+    "dimensions": [
+      388.891,
+      80.4632,
+      169.9
+    ]
+  },
+  {
+    "file": "super+scoop+squared_100_scale_4_wall.3mf",
+    "roots": 1,
+    "nodes": 2,
+    "meshes": 1,
+    "triangles": 6270,
+    "seconds": 0.00683775,
+    "peakMiB": 18,
+    "dimensions": [
+      110.701,
+      121.352,
+      87.45
+    ]
+  },
+  {
+    "file": "免系鞋带扣-终极版-2对.3mf",
+    "roots": 4,
+    "nodes": 8,
+    "meshes": 1,
+    "triangles": 5880,
+    "seconds": 0.00557296,
+    "peakMiB": 18,
+    "dimensions": [
+      47.7679,
+      39.7441,
+      3.3
+    ]
+  },
+  {
+    "file": "八齿袜夹2.3mf",
+    "roots": 1,
+    "nodes": 2,
+    "meshes": 1,
+    "triangles": 17736,
+    "seconds": 0.0122146,
+    "peakMiB": 19,
+    "dimensions": [
+      205.648,
+      205.648,
+      3.5
+    ]
+  },
+  {
+    "file": "内衣袜子夹子.3mf",
+    "roots": 1,
+    "nodes": 3,
+    "meshes": 2,
+    "triangles": 4126,
+    "seconds": 0.00725717,
+    "peakMiB": 18,
+    "dimensions": [
+      28.0528,
+      98.6551,
+      25.6
+    ]
+  },
+  {
+    "file": "刀架 & 砧板架 v2.step",
+    "roots": 1,
+    "nodes": 6,
+    "meshes": 2,
+    "triangles": 13645,
+    "seconds": 0.112256,
+    "peakMiB": 47,
+    "dimensions": [
+      160.228,
+      161.996,
+      184.95
+    ]
+  },
+  {
+    "file": "分件打印 (1).3mf",
+    "roots": 14,
+    "nodes": 29,
+    "meshes": 15,
+    "triangles": 2771708,
+    "seconds": 1.4337,
+    "peakMiB": 408,
+    "dimensions": [
+      761.469,
+      457.826,
+      248.052
+    ]
+  },
+  {
+    "file": "化妆品收纳盒.3mf",
+    "roots": 1,
+    "nodes": 2,
+    "meshes": 1,
+    "triangles": 6958,
+    "seconds": 0.00745542,
+    "peakMiB": 18,
+    "dimensions": [
+      200.0,
+      140.0,
+      98.5
+    ]
+  },
+  {
+    "file": "厨房水槽下水滤网.3mf",
+    "roots": 2,
+    "nodes": 4,
+    "meshes": 2,
+    "triangles": 68982,
+    "seconds": 0.0391871,
+    "peakMiB": 27,
+    "dimensions": [
+      148.426,
+      160.364,
+      28.0
+    ]
+  },
+  {
+    "file": "厨房水槽下水滤网.step",
+    "roots": 1,
+    "nodes": 1,
+    "meshes": 1,
+    "triangles": 39376,
+    "seconds": 0.525641,
+    "peakMiB": 135,
+    "dimensions": [
+      105.0,
+      105.0,
+      28.0
+    ]
+  },
+  {
+    "file": "厨房水槽下水滤网v2.step",
+    "roots": 1,
+    "nodes": 1,
+    "meshes": 1,
+    "triangles": 39376,
+    "seconds": 0.51786,
+    "peakMiB": 135,
+    "dimensions": [
+      105.0,
+      105.0,
+      17.0
+    ]
+  },
+  {
+    "file": "合金弹头.3mf",
+    "roots": 8,
+    "nodes": 16,
+    "meshes": 8,
+    "triangles": 417850,
+    "seconds": 0.20939,
+    "peakMiB": 75,
+    "dimensions": [
+      732.388,
+      408.859,
+      45.3804
+    ]
+  },
+  {
+    "file": "垫片.step",
+    "roots": 1,
+    "nodes": 1,
+    "meshes": 1,
+    "triangles": 2288,
+    "seconds": 0.00878675,
+    "peakMiB": 25,
+    "dimensions": [
+      8.1,
+      8.1,
+      5.0
+    ]
+  },
+  {
+    "file": "城堡 3mf.3mf",
+    "roots": 1,
+    "nodes": 2,
+    "meshes": 1,
+    "triangles": 999458,
+    "seconds": 0.499475,
+    "peakMiB": 171,
+    "dimensions": [
+      139.705,
+      137.293,
+      128.28
+    ]
+  },
+  {
+    "file": "壁挂垃圾桶挂架.step",
+    "roots": 1,
+    "nodes": 1,
+    "meshes": 1,
+    "triangles": 650,
+    "seconds": 0.0133976,
+    "peakMiB": 28,
+    "dimensions": [
+      104.0,
+      25.0,
+      25.5
+    ]
+  },
+  {
+    "file": "外出便携牙刷杯.3mf",
+    "roots": 2,
+    "nodes": 4,
+    "meshes": 2,
+    "triangles": 71188,
+    "seconds": 0.0394261,
+    "peakMiB": 26,
+    "dimensions": [
+      277.985,
+      61.8781,
+      130.0
+    ]
+  },
+  {
+    "file": "宜家skadis猫咪挂钩.3mf",
+    "roots": 4,
+    "nodes": 8,
+    "meshes": 1,
+    "triangles": 248376,
+    "seconds": 0.0359021,
+    "peakMiB": 25,
+    "dimensions": [
+      115.338,
+      124.134,
+      4.8
+    ]
+  },
+  {
+    "file": "富贵竹支撑架.step",
+    "roots": 1,
+    "nodes": 1,
+    "meshes": 1,
+    "triangles": 4788,
+    "seconds": 0.0577398,
+    "peakMiB": 43,
+    "dimensions": [
+      336.5,
+      167.959,
+      4.0
+    ]
+  },
+  {
+    "file": "小米洗手机挂架(2).3mf",
+    "roots": 1,
+    "nodes": 2,
+    "meshes": 1,
+    "triangles": 52342,
+    "seconds": 0.0298006,
+    "peakMiB": 23,
+    "dimensions": [
+      77.1,
+      86.0982,
+      50.0054
+    ]
+  },
+  {
+    "file": "小米洗手机挂架.3mf",
+    "roots": 1,
+    "nodes": 2,
+    "meshes": 1,
+    "triangles": 52342,
+    "seconds": 0.0297899,
+    "peakMiB": 23,
+    "dimensions": [
+      77.1,
+      86.0982,
+      50.0054
+    ]
+  },
+  {
+    "file": "小米鱼缸一代旋转支架.3mf",
+    "roots": 4,
+    "nodes": 8,
+    "meshes": 4,
+    "triangles": 11728,
+    "seconds": 0.0103894,
+    "peakMiB": 19,
+    "dimensions": [
+      133.949,
+      220.151,
+      15.5
+    ]
+  },
+  {
+    "file": "小米鱼缸增高支架_A1MINI.3mf",
+    "roots": 12,
+    "nodes": 24,
+    "meshes": 12,
+    "triangles": 2752,
+    "seconds": 0.00894112,
+    "peakMiB": 18,
+    "dimensions": [
+      603.696,
+      387.344,
+      127.55
+    ]
+  },
+  {
+    "file": "小米鱼缸增高架大倒角.3mf",
+    "roots": 4,
+    "nodes": 8,
+    "meshes": 4,
+    "triangles": 35148,
+    "seconds": 0.0222517,
+    "peakMiB": 22,
+    "dimensions": [
+      234.322,
+      251.807,
+      22.0
+    ]
+  },
+  {
+    "file": "小米鱼缸旋转增高支架（可任意位置悬停）.3mf",
+    "roots": 8,
+    "nodes": 20,
+    "meshes": 10,
+    "triangles": 179234,
+    "seconds": 0.0869304,
+    "peakMiB": 37,
+    "dimensions": [
+      115.884,
+      143.134,
+      81.8177
+    ]
+  },
+  {
+    "file": "小米鱼缸盖子垫.3mf",
+    "roots": 4,
+    "nodes": 8,
+    "meshes": 1,
+    "triangles": 144,
+    "seconds": 0.00481258,
+    "peakMiB": 17,
+    "dimensions": [
+      30.0578,
+      45.2989,
+      15.0
+    ]
+  },
+  {
+    "file": "小米鱼缸隔离盒3.0（优化，0.4）.3mf",
+    "roots": 1,
+    "nodes": 2,
+    "meshes": 1,
+    "triangles": 11960,
+    "seconds": 0.00951529,
+    "peakMiB": 18,
+    "dimensions": [
+      85.0,
+      80.8,
+      95.0
+    ]
+  },
+  {
+    "file": "山.3mf",
+    "roots": 1,
+    "nodes": 2,
+    "meshes": 1,
+    "triangles": 702058,
+    "seconds": 0.323276,
+    "peakMiB": 70,
+    "dimensions": [
+      150.0,
+      150.0,
+      77.9082
+    ]
+  },
+  {
+    "file": "山姆洗脸巾洞洞板挂架.stl",
+    "roots": 1,
+    "nodes": 1,
+    "meshes": 1,
+    "triangles": 9732,
+    "seconds": 0.00235354,
+    "peakMiB": 15,
+    "dimensions": [
+      110.0,
+      100.0,
+      222.0
+    ]
+  },
+  {
+    "file": "底座.3mf",
+    "roots": 1,
+    "nodes": 2,
+    "meshes": 1,
+    "triangles": 97252,
+    "seconds": 0.049498,
+    "peakMiB": 30,
+    "dimensions": [
+      80.0,
+      80.0,
+      15.0
+    ]
+  },
+  {
+    "file": "打印版清洁器.3mf",
+    "roots": 3,
+    "nodes": 6,
+    "meshes": 3,
+    "triangles": 825404,
+    "seconds": 0.401075,
+    "peakMiB": 141,
+    "dimensions": [
+      132.497,
+      131.997,
+      50.0
+    ]
+  },
+  {
+    "file": "抽水草过滤器.step",
+    "roots": 1,
+    "nodes": 1,
+    "meshes": 1,
+    "triangles": 27730,
+    "seconds": 0.827812,
+    "peakMiB": 209,
+    "dimensions": [
+      41.9631,
+      149.0,
+      41.9816
+    ]
+  },
+  {
+    "file": "挂篮.step",
+    "roots": 1,
+    "nodes": 1,
+    "meshes": 1,
+    "triangles": 11036,
+    "seconds": 0.544134,
+    "peakMiB": 235,
+    "dimensions": [
+      80.0,
+      89.0,
+      200.0
+    ]
+  },
+  {
+    "file": "桌腿增高支架.3mf",
+    "roots": 12,
+    "nodes": 24,
+    "meshes": 3,
+    "triangles": 31936,
+    "seconds": 0.00903833,
+    "peakMiB": 19,
+    "dimensions": [
+      462.009,
+      184.0,
+      48.0
+    ]
+  },
+  {
+    "file": "桌腿增高支架.step",
+    "roots": 1,
+    "nodes": 1,
+    "meshes": 1,
+    "triangles": 5264,
+    "seconds": 0.0447196,
+    "peakMiB": 39,
+    "dimensions": [
+      60.0,
+      60.0,
+      70.0
+    ]
+  },
+  {
+    "file": "橱柜门铰链断裂修补.3mf",
+    "roots": 1,
+    "nodes": 2,
+    "meshes": 1,
+    "triangles": 1484,
+    "seconds": 0.0049955,
+    "peakMiB": 17,
+    "dimensions": [
+      46.0,
+      82.0,
+      5.0
+    ]
+  },
+  {
+    "file": "油烟机门板.step",
+    "roots": 1,
+    "nodes": 1,
+    "meshes": 1,
+    "triangles": 52,
+    "seconds": 0.00657537,
+    "peakMiB": 25,
+    "dimensions": [
+      455.0,
+      19.0,
+      136.0
+    ]
+  },
+  {
+    "file": "洗脸巾架.3mf",
+    "roots": 1,
+    "nodes": 2,
+    "meshes": 1,
+    "triangles": 7352,
+    "seconds": 0.00722367,
+    "peakMiB": 18,
+    "dimensions": [
+      125.0,
+      105.0,
+      225.0
+    ]
+  },
+  {
+    "file": "洞洞板(3).3mf",
+    "roots": 19,
+    "nodes": 38,
+    "meshes": 19,
+    "triangles": 855292,
+    "seconds": 0.403427,
+    "peakMiB": 134,
+    "dimensions": [
+      854.4,
+      752.603,
+      25.0
+    ]
+  },
+  {
+    "file": "洞洞板.3mf",
+    "roots": 19,
+    "nodes": 38,
+    "meshes": 19,
+    "triangles": 855292,
+    "seconds": 0.409684,
+    "peakMiB": 134,
+    "dimensions": [
+      854.4,
+      752.603,
+      25.0
+    ]
+  },
+  {
+    "file": "洞洞板连接件.3mf",
+    "roots": 6,
+    "nodes": 12,
+    "meshes": 3,
+    "triangles": 19468,
+    "seconds": 0.00857054,
+    "peakMiB": 19,
+    "dimensions": [
+      120.146,
+      91.9999,
+      17.0
+    ]
+  },
+  {
+    "file": "洞洞板连接件.step",
+    "roots": 1,
+    "nodes": 1,
+    "meshes": 1,
+    "triangles": 11272,
+    "seconds": 0.0925824,
+    "peakMiB": 56,
+    "dimensions": [
+      160.0,
+      110.0,
+      17.0
+    ]
+  },
+  {
+    "file": "洞洞板连接组件.step",
+    "roots": 1,
+    "nodes": 1,
+    "meshes": 1,
+    "triangles": 4558,
+    "seconds": 0.0409157,
+    "peakMiB": 38,
+    "dimensions": [
+      160.0,
+      30.0,
+      17.0
+    ]
+  },
+  {
+    "file": "浇花器-101015.3mf",
+    "roots": 3,
+    "nodes": 3,
+    "meshes": 3,
+    "triangles": 8176,
+    "seconds": 0.00682479,
+    "peakMiB": 17,
+    "dimensions": [
+      256.2,
+      174.609,
+      153.0
+    ]
+  },
+  {
+    "file": "浇花器.3mf",
+    "roots": 3,
+    "nodes": 3,
+    "meshes": 3,
+    "triangles": 8406,
+    "seconds": 0.00612792,
+    "peakMiB": 17,
+    "dimensions": [
+      296.2,
+      182.809,
+      183.0
+    ]
+  },
+  {
+    "file": "浇花器底座-16.3mf",
+    "roots": 1,
+    "nodes": 1,
+    "meshes": 1,
+    "triangles": 256,
+    "seconds": 0.00194217,
+    "peakMiB": 17,
+    "dimensions": [
+      109.0,
+      109.0,
+      162.0
+    ]
+  },
+  {
+    "file": "测试磁铁按键.step",
+    "roots": 1,
+    "nodes": 1,
+    "meshes": 1,
+    "triangles": 3564,
+    "seconds": 0.045205,
+    "peakMiB": 41,
+    "dimensions": [
+      43.0,
+      40.0,
+      9.0
+    ]
+  },
+  {
+    "file": "珊瑚.3mf",
+    "roots": 1,
+    "nodes": 3,
+    "meshes": 2,
+    "triangles": 470444,
+    "seconds": 0.246595,
+    "peakMiB": 89,
+    "dimensions": [
+      249.741,
+      120.0,
+      113.71
+    ]
+  },
+  {
+    "file": "电动车手机支架.step",
+    "roots": 1,
+    "nodes": 1,
+    "meshes": 1,
+    "triangles": 360,
+    "seconds": 0.0108618,
+    "peakMiB": 27,
+    "dimensions": [
+      29.5442,
+      23.3562,
+      20.0
+    ]
+  },
+  {
+    "file": "碗柜收纳.step",
+    "roots": 1,
+    "nodes": 1,
+    "meshes": 1,
+    "triangles": 58352,
+    "seconds": 0.613313,
+    "peakMiB": 204,
+    "dimensions": [
+      120.0,
+      100.0,
+      438.0
+    ]
+  },
+  {
+    "file": "碗盘架.3mf",
+    "roots": 18,
+    "nodes": 36,
+    "meshes": 7,
+    "triangles": 103362,
+    "seconds": 0.0361922,
+    "peakMiB": 26,
+    "dimensions": [
+      243.0,
+      238.0,
+      93.8
+    ]
+  },
+  {
+    "file": "筒射灯延长环 v1.step",
+    "roots": 1,
+    "nodes": 1,
+    "meshes": 1,
+    "triangles": 107306,
+    "seconds": 0.386142,
+    "peakMiB": 68,
+    "dimensions": [
+      88.1769,
+      88.1884,
+      31.0
+    ]
+  },
+  {
+    "file": "筒射灯延长环 v3.step",
+    "roots": 1,
+    "nodes": 1,
+    "meshes": 1,
+    "triangles": 107448,
+    "seconds": 0.387689,
+    "peakMiB": 68,
+    "dimensions": [
+      88.1769,
+      88.1884,
+      36.0
+    ]
+  },
+  {
+    "file": "茶盘 v0.step",
+    "error": "文件中没有可显示的几何体"
+  },
+  {
+    "file": "茶盘 v1.step",
+    "roots": 1,
+    "nodes": 1,
+    "meshes": 1,
+    "triangles": 22678,
+    "seconds": 0.181043,
+    "peakMiB": 69,
+    "dimensions": [
+      347.0,
+      207.0,
+      15.0
+    ]
+  },
+  {
+    "file": "衣服撑子夹子连接件.step",
+    "roots": 1,
+    "nodes": 1,
+    "meshes": 1,
+    "triangles": 4412,
+    "seconds": 0.0217788,
+    "peakMiB": 29,
+    "dimensions": [
+      24.5565,
+      4.0,
+      21.2425
+    ]
+  },
+  {
+    "file": "金字塔 3mf.3mf",
+    "roots": 1,
+    "nodes": 2,
+    "meshes": 1,
+    "triangles": 723314,
+    "seconds": 0.365243,
+    "peakMiB": 133,
+    "dimensions": [
+      152.393,
+      141.996,
+      63.9696
+    ]
+  },
+  {
+    "file": "门槛条 v2.step",
+    "roots": 1,
+    "nodes": 1,
+    "meshes": 1,
+    "triangles": 13500,
+    "seconds": 0.28962,
+    "peakMiB": 102,
+    "dimensions": [
+      52.0,
+      970.0,
+      31.0
+    ]
+  },
+  {
+    "file": "门槛条 v3.step",
+    "roots": 1,
+    "nodes": 1,
+    "meshes": 1,
+    "triangles": 12060,
+    "seconds": 0.274024,
+    "peakMiB": 95,
+    "dimensions": [
+      52.0,
+      670.0,
+      31.0
+    ]
+  },
+  {
+    "file": "门槛条.step",
+    "roots": 1,
+    "nodes": 1,
+    "meshes": 1,
+    "triangles": 10684,
+    "seconds": 0.266711,
+    "peakMiB": 93,
+    "dimensions": [
+      52.0,
+      970.0,
+      37.0
+    ]
+  },
+  {
+    "file": "鞋带米奇装饰件.3mf",
+    "roots": 1,
+    "nodes": 2,
+    "meshes": 1,
+    "triangles": 60198,
+    "seconds": 0.0564751,
+    "peakMiB": 33,
+    "dimensions": [
+      24.124,
+      21.6773,
+      8.0
+    ]
+  },
+  {
+    "file": "饭盒密封块.step",
+    "roots": 1,
+    "nodes": 1,
+    "meshes": 1,
+    "triangles": 2020,
+    "seconds": 0.0182609,
+    "peakMiB": 29,
+    "dimensions": [
+      24.0,
+      25.0,
+      6.5
+    ]
+  }
+]

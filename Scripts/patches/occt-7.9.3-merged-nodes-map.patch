@@ -1,0 +1,27 @@
+--- a/src/Poly/Poly_MergeNodesTool.hxx
++++ b/src/Poly/Poly_MergeNodesTool.hxx
+@@ -222,6 +222,8 @@
+     //! Main constructor.
+     Standard_EXPORT MergedNodesMap(const int theNbBuckets);
+ 
++    Standard_EXPORT ~MergedNodesMap() override;
++
+     //! Return merge angle in radians;
+     double MergeAngle() const { return myAngle; }
+ 
+--- a/src/Poly/Poly_MergeNodesTool.cxx
++++ b/src/Poly/Poly_MergeNodesTool.cxx
+@@ -70,6 +70,13 @@
+       myToMergeOpposite(false)
+ {
+   //
++}
++
++//=================================================================================================
++
++Poly_MergeNodesTool::MergedNodesMap::~MergedNodesMap()
++{
++  Destroy(DataMapNode::delNode, Standard_True);
+ }
+ 
+ //=================================================================================================

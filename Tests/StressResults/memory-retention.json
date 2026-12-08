@@ -1,0 +1,215 @@
+{
+  "default": {
+    "windowSamples": [
+      {
+        "alive": {},
+        "footMiB": 8.188117980957031,
+        "heapMiB": 1.8700103759765625,
+        "metalMiB": 0.078125,
+        "round": 0,
+        "rssMiB": 34.921875
+      },
+      {
+        "alive": {},
+        "footMiB": 1433.0178451538086,
+        "heapMiB": 8.760818481445312,
+        "metalMiB": 0.90625,
+        "round": 1,
+        "rssMiB": 1538.28125
+      },
+      {
+        "alive": {},
+        "footMiB": 1610.1742553710938,
+        "heapMiB": 8.966796875,
+        "metalMiB": 0.453125,
+        "round": 2,
+        "rssMiB": 1992.890625
+      },
+      {
+        "alive": {},
+        "footMiB": 1693.502311706543,
+        "heapMiB": 9.113067626953125,
+        "metalMiB": 0.453125,
+        "round": 3,
+        "rssMiB": 1902.625
+      },
+      {
+        "alive": {},
+        "footMiB": 1927.8618240356445,
+        "heapMiB": 9.0992431640625,
+        "metalMiB": 0.453125,
+        "round": 4,
+        "rssMiB": 2128.5
+      },
+      {
+        "alive": {},
+        "footMiB": 1928.0024490356445,
+        "heapMiB": 9.249588012695312,
+        "metalMiB": 0.453125,
+        "round": 5,
+        "rssMiB": 2128.828125
+      },
+      {
+        "alive": {},
+        "footMiB": 1686.986686706543,
+        "heapMiB": 9.2523193359375,
+        "metalMiB": 0.453125,
+        "round": -1,
+        "rssMiB": 1903.1875
+      },
+      {
+        "alive": {},
+        "footMiB": 1686.861686706543,
+        "heapMiB": 9.145278930664062,
+        "metalMiB": 0.453125,
+        "round": -10,
+        "rssMiB": 1903.0625
+      },
+      {
+        "alive": {},
+        "footMiB": 1390.9396057128906,
+        "heapMiB": 9.150558471679688,
+        "metalMiB": 0.453125,
+        "round": -30,
+        "rssMiB": 1325.921875
+      },
+      {
+        "alive": {},
+        "footMiB": 1390.9396057128906,
+        "heapMiB": 9.154953002929688,
+        "metalMiB": 0.453125,
+        "round": -31,
+        "rssMiB": 1327.140625
+      }
+    ],
+    "afterReliefBytes": 0,
+    "vmmapAfterClose": [
+      "Physical footprint:         1.6G",
+      "IOAccelerator                       64K      64K      64K       0K       0K       0K       0K        2",
+      "IOAccelerator (graphics)           464K     448K     448K       0K       0K     448K       0K        6",
+      "IOSurface                          624K     400K     384K      16K       0K     400K       0K       16",
+      "Malloc Large (empty)               1.3G     1.3G     1.3G       0K       0K       0K       0K       15         see MALLOC ZONE table below",
+      "Malloc Small                      50.5M    34.4M    32.0M    1264K       0K       0K       0K       84         see MALLOC ZONE table below",
+      "Malloc Small (empty)             445.5M   440.1M   440.0M       0K       0K       0K       0K      141         see MALLOC ZONE table below",
+      "DefaultMallocZone_0x106548000              501.8M     476.4M     473.9M      1264K      49920      9195K     466.2M     99%     180"
+    ],
+    "readerOnly": [
+      "0 startup footprint=1.80 heap=0.12 rss=2.64",
+      "1 parsed footprint=1241.17 heap=1234.82 rss=1242.19",
+      "1 destroyed footprint=999.11 heap=0.15 rss=1242.36",
+      "2 parsed footprint=999.35 heap=1234.82 rss=1242.59",
+      "2 destroyed footprint=968.27 heap=0.15 rss=1242.72",
+      "3 parsed footprint=968.35 heap=1234.82 rss=1242.80",
+      "3 destroyed footprint=968.35 heap=0.15 rss=1242.80",
+      "3 idle footprint=968.35 heap=0.15 rss=1242.80",
+      "relief_bytes=0",
+      "3 relief footprint=968.35 heap=0.15 rss=1242.80"
+    ]
+  },
+  "spaceEfficient": {
+    "windowSamples": [
+      {
+        "alive": {},
+        "footMiB": 6.609992980957031,
+        "heapMiB": 1.8714752197265625,
+        "metalMiB": 0.078125,
+        "round": 0,
+        "rssMiB": 34.609375
+      },
+      {
+        "alive": {},
+        "footMiB": 24.04815673828125,
+        "heapMiB": 8.67523193359375,
+        "metalMiB": 0.90625,
+        "round": 1,
+        "rssMiB": 535.90625
+      },
+      {
+        "alive": {},
+        "footMiB": 265.2358169555664,
+        "heapMiB": 8.902969360351562,
+        "metalMiB": 0.453125,
+        "round": 2,
+        "rssMiB": 764.84375
+      },
+      {
+        "alive": {},
+        "footMiB": 24.25128173828125,
+        "heapMiB": 9.022308349609375,
+        "metalMiB": 0.453125,
+        "round": 3,
+        "rssMiB": 539.34375
+      },
+      {
+        "alive": {},
+        "footMiB": 24.37628173828125,
+        "heapMiB": 9.108078002929688,
+        "metalMiB": 0.453125,
+        "round": 4,
+        "rssMiB": 539.546875
+      },
+      {
+        "alive": {},
+        "footMiB": 265.1420669555664,
+        "heapMiB": 9.175918579101562,
+        "metalMiB": 0.453125,
+        "round": 5,
+        "rssMiB": 751.96875
+      },
+      {
+        "alive": {},
+        "footMiB": 23.891929626464844,
+        "heapMiB": 9.041976928710938,
+        "metalMiB": 0.453125,
+        "round": -1,
+        "rssMiB": 539.609375
+      },
+      {
+        "alive": {},
+        "footMiB": 23.891929626464844,
+        "heapMiB": 9.027511596679688,
+        "metalMiB": 0.453125,
+        "round": -10,
+        "rssMiB": 539.578125
+      },
+      {
+        "alive": {},
+        "footMiB": 23.891929626464844,
+        "heapMiB": 9.031784057617188,
+        "metalMiB": 0.453125,
+        "round": -30,
+        "rssMiB": 539.578125
+      },
+      {
+        "alive": {},
+        "footMiB": 23.923179626464844,
+        "heapMiB": 9.036056518554688,
+        "metalMiB": 0.453125,
+        "round": -31,
+        "rssMiB": 539.609375
+      }
+    ],
+    "afterReliefBytes": 0,
+    "vmmapAfterClose": [
+      "Physical footprint:         23.9M",
+      "IOAccelerator                       64K      64K      64K       0K       0K       0K       0K        2",
+      "IOAccelerator (graphics)           464K     448K     448K       0K       0K     448K       0K        6",
+      "IOSurface                          544K     400K     400K       0K       0K     400K       0K       11",
+      "Malloc Small                      38.3M    30.9M    13.5M       0K       0K       0K       0K       83         see MALLOC ZONE table below",
+      "Malloc Small (empty)             445.7M   444.4M      48K       0K       0K       0K       0K      142         see MALLOC ZONE table below",
+      "DefaultMallocZone_0x103334000              489.4M     477.1M      15.9M         0K      48344      9099K      7157K     45%     177"
+    ],
+    "readerOnly": [
+      "0 startup footprint=1.72 heap=0.12 rss=2.59",
+      "1 parsed footprint=1236.33 heap=1234.82 rss=1242.03",
+      "1 destroyed footprint=3.05 heap=0.15 rss=280.80",
+      "2 parsed footprint=964.83 heap=1234.82 rss=1242.28",
+      "2 destroyed footprint=3.05 heap=0.15 rss=281.02",
+      "3 parsed footprint=964.80 heap=1234.82 rss=1242.34",
+      "3 destroyed footprint=3.05 heap=0.15 rss=281.08",
+      "3 idle footprint=3.05 heap=0.15 rss=281.08",
+      "relief_bytes=0",
+      "3 relief footprint=3.05 heap=0.15 rss=281.08"
+    ]
+  }
+}
