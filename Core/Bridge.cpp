@@ -99,5 +99,6 @@ MVMeshView mvMesh(const MVScene *s, int32_t i) {
 }
 MVNodeView mvNode(const MVScene *s, int32_t i) {
   const auto &n = s->nodes.at(i);
-  return {n.name.c_str(), n.parent, n.mesh, n.local, n.color};
+  return {n.name.c_str(), n.parent, n.mesh, n.local, n.color, n.modelResourceID,
+          n.hasMaterialColor};
 }

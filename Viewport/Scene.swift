@@ -22,7 +22,8 @@ final class RenderScene {
   var triangles = 0
   let minimum, maximum: SIMD3<Double>
   let unit: String
-  init(native: OpaquePointer, device: MTLDevice, unit: String, check: () throws -> Void) throws {
+  init(native: OpaquePointer, device: MTLDevice, unit: String,
+       filaments: FilamentColors?, check: () throws -> Void) throws {
     self.unit = unit
     let bounds = mvBounds(native)
     minimum = bounds.minimum
@@ -46,6 +47,9 @@ final class RenderScene {
               bytes: $0, length: Int(m.indexCount) / 3 * 4, options: .storageModeShared)
           }, count: Int(m.indexCount), origin: m.origin))
     }
+    // Nodes arrive in preorder. Keep filament assignments scoped to each build item,
+    // even when two instances share the same geometry or local part ID.
+    var objectColors: FilamentColors.ObjectColors?
     for i in 0..<mvNodeCount(native) {
       try check()
       let n = mvNode(native, i)
@@ -53,10 +57,12 @@ final class RenderScene {
       let mesh = Int(n.mesh)
       let id = Int(i)
       let world = parent < 0 ? n.local : parts[parent].world * n.local
+      if parent < 0 { objectColors = filaments?.objects[n.modelResourceID] }
+      let filament = objectColors?.parts[n.modelResourceID] ?? objectColors?.base
       parts.append(
         Part(
           id: id, parent: parent, mesh: mesh, name: String(cString: n.name), world: world,
-          color: n.color))
+          color: n.hasMaterialColor ? n.color : (filament ?? n.color)))
       if parent < 0 { roots.append(id) } else { parts[parent].children.append(id) }
       guard mesh >= 0 else { continue }
       let m = meshes[mesh]
@@ -147,7 +153,9 @@ final class ViewerState: ObservableObject {
         }
         let scene = try RenderScene(
           native: native, device: device,
-          unit: url.pathExtension.lowercased() == "stl" ? "模型单位" : "mm", check: request.check)
+          unit: url.pathExtension.lowercased() == "stl" ? "模型单位" : "mm",
+          filaments: is3MF ? try FilamentColors(url, check: request.check) : nil,
+          check: request.check)
         return (scene, nil)
       }
       DispatchQueue.main.async {

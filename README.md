@@ -12,13 +12,13 @@ look3D is a native, read-only 3D file viewer for macOS. Press **Space** in Finde
 | --- | --- |
 | STL (`.stl`) | ASCII and binary meshes, including files containing multiple solids. Dimensions are shown in **model units** because STL does not specify a length unit. |
 | STEP (`.step`, `.stp`) | Parts and assemblies embedded in a single file, with their names, placements and available part or face colors. Dimensions are shown in millimeters. |
-| 3MF (`.3mf`) | Objects placed on the build plate, nested components, shared meshes, and basic material or face colors. Supports references across model parts inside a Production Extension package. Dimensions are shown in millimeters. |
+| 3MF (`.3mf`) | Objects placed on the build plate, nested components, shared meshes, basic materials, face colors and Bambu Studio filament colors. Supports references across model parts inside a Production Extension package. Dimensions are shown in millimeters. |
 
 Each file opens in its own window. The part tree lets you select and hide individual instances while keeping the rest of the assembly visible. Repeated parts share mesh buffers. The information panel shows instance count, triangle count and the dimensions of the model’s axis-aligned bounding box. Textures, external STEP assembly files and slicer-specific print settings are outside the current scope.
 
 ## Install the release DMG
 
-1. Open **Releases** on this repository’s GitHub page. Under **Assets**, download `look3D-1.0-macOS-arm64.dmg` for version 1.0.
+1. Open **Releases** on this repository’s GitHub page. Under **Assets**, download `look3D-1.1-macOS-arm64.dmg`.
 2. Open the DMG and drag **look3D.app** onto the **Applications** shortcut. Eject the disk image and launch **look3D** from Applications.
 3. **If macOS blocks the first launch**, dismiss the alert. Open **Apple menu → System Settings → Privacy & Security**, scroll down to **Security**, find the message for **look3D** and click **Open Anyway**. Authenticate if prompted and confirm that you want to open the app. This release uses an ad hoc signature and is not notarized by Apple. Grant this exception only for a copy you trust. The option appears after a blocked launch attempt. [Apple’s instructions](https://support.apple.com/en-us/102445)
 4. To try Quick Look, select an STL, STEP or 3MF file in Finder and press **Space**. You can keep your existing default app for double-clicking files. If several apps provide previews for the same type, macOS chooses the provider.

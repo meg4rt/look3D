@@ -49,7 +49,11 @@ import MetalKit
       }
       if state.loading || state.message != nil { throw ImportFailure(state.message ?? "Timed out") }
     }
-    let inputs = CommandLine.arguments.dropFirst().map { URL(fileURLWithPath: $0) }
+    var arguments = CommandLine.arguments.dropFirst()
+    let checksFilaments = arguments.first == "--filament-fixture"
+    if checksFilaments { arguments = arguments.dropFirst() }
+    let inputs = arguments.map { URL(fileURLWithPath: $0) }
+    if checksFilaments && inputs.isEmpty { throw ImportFailure("Missing filament fixture") }
     for url in inputs {
       let large = ["rose complete.3mf", "Hogwarts.3mf"].contains(url.lastPathComponent)
       let start = Date()
@@ -61,6 +65,37 @@ import MetalKit
       let original = pixels()
       let drawn = original.filter { $0 != original[0] }.count
       guard drawn > 30 else { throw ImportFailure("Blank viewport: \(url.lastPathComponent)") }
+      if checksFilaments && url == inputs.first {
+        var cancellationChecks = 0
+        do {
+          _ = try FilamentColors(url) {
+            cancellationChecks += 1
+            if cancellationChecks == 7 { throw CancellationError() }
+          }
+          throw ImportFailure("Filament parsing ignored cancellation")
+        } catch is CancellationError {
+          // Cancellation while visiting object parts must unwind and close the archive.
+        }
+        let meshes = state.scene!.parts.filter { $0.mesh >= 0 }
+        let red = SIMD4<Float>(1, 0, 0, 1)
+        let green = SIMD4<Float>(0, 1, 0, 1)
+        guard meshes.count == 2,
+          meshes.first(where: { $0.name == "Inherited" })?.color == green,
+          meshes.first(where: { $0.name == "Override" })?.color == red
+        else { throw ImportFailure("Object inheritance or part filament override failed") }
+        let redPixels = original.filter { pixel in
+          let r = Int(pixel >> 16 & 255), g = Int(pixel >> 8 & 255), b = Int(pixel & 255)
+          return r > 70 && r > g * 2 && r > b * 2
+        }.count
+        let greenPixels = original.filter { pixel in
+          let r = Int(pixel >> 16 & 255), g = Int(pixel >> 8 & 255), b = Int(pixel & 255)
+          return g > 70 && g > r * 2 && g > b * 2
+        }.count
+        guard redPixels > 15 && greenPixels > 15 else {
+          throw ImportFailure("Both filament colors were not rendered")
+        }
+        print("Filament colors rendered red=\(redPixels) green=\(greenPixels)")
+      }
       // Selecting a root changes the visible pixels and hiding every root clears the framebuffer.
       state.selected = state.scene!.roots.first
       view.display(state)

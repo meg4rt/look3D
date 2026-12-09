@@ -23,6 +23,8 @@ typedef struct {
   int32_t parent, mesh;
   simd_double4x4 local;
   simd_float4 color;
+  uint32_t modelResourceID; // Original object ID within its 3MF model part.
+  bool hasMaterialColor;
 } MVNodeView;
 MVJob *mvJobCreate(void);
 void mvJobCancel(MVJob *job);

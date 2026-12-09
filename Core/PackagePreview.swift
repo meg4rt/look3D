@@ -45,22 +45,23 @@ enum PackagePreview {
     return try thumbnail(in: archive)
   }
 
-  private static func thumbnail(in archive: unzFile) throws -> Data {
-    func read(_ name: String, limit: Int) -> Data? {
-      var info = unz_file_info64()
-      guard unzLocateFile(archive, name, 2) == UNZ_OK,
-        unzGetCurrentFileInfo64(archive, &info, nil, 0, nil, 0, nil, 0) == UNZ_OK,
-        info.uncompressed_size > 0, info.uncompressed_size <= limit,
-        unzOpenCurrentFile(archive) == UNZ_OK
-      else { return nil }
-      var data = Data(count: Int(info.uncompressed_size))
-      let n = data.withUnsafeMutableBytes {
-        unzReadCurrentFile(archive, $0.baseAddress, UInt32($0.count))
-      }
-      let crc = unzCloseCurrentFile(archive)
-      return n == data.count && crc == UNZ_OK ? data : nil
+  static func read(_ name: String, in archive: unzFile, limit: Int) -> Data? {
+    var info = unz_file_info64()
+    guard unzLocateFile(archive, name, 2) == UNZ_OK,
+      unzGetCurrentFileInfo64(archive, &info, nil, 0, nil, 0, nil, 0) == UNZ_OK,
+      info.uncompressed_size > 0, info.uncompressed_size <= limit,
+      unzOpenCurrentFile(archive) == UNZ_OK
+    else { return nil }
+    var data = Data(count: Int(info.uncompressed_size))
+    let n = data.withUnsafeMutableBytes {
+      unzReadCurrentFile(archive, $0.baseAddress, UInt32($0.count))
     }
-    if let rel = read("_rels/.rels", limit: 1 << 20),
+    let crc = unzCloseCurrentFile(archive)
+    return n == data.count && crc == UNZ_OK ? data : nil
+  }
+
+  private static func thumbnail(in archive: unzFile) throws -> Data {
+    if let rel = read("_rels/.rels", in: archive, limit: 1 << 20),
       let doc = try? XMLDocument(data: rel, options: [.nodeLoadExternalEntitiesNever])
     {
       for child in doc.rootElement()?.children ?? [] {
@@ -69,12 +70,64 @@ enum PackagePreview {
           let target = element.attribute(forName: "Target")?.stringValue
         else { continue }
         if let image = read(
-          target.trimmingCharacters(in: CharacterSet(charactersIn: "/")), limit: 8 << 20)
+          target.trimmingCharacters(in: CharacterSet(charactersIn: "/")), in: archive, limit: 8 << 20)
         {
           return image
         }
       }
     }
     throw ImportFailure("模型超出交互预览预算，请用主应用打开")
+  }
+}
+
+// Bambu Studio stores filament assignments separately from standard 3MF materials.
+struct FilamentColors {
+  struct ObjectColors {
+    var base: SIMD4<Float>?
+    var parts: [UInt32: SIMD4<Float>] = [:]
+  }
+  var objects: [UInt32: ObjectColors] = [:]
+
+  init(_ url: URL, check: () throws -> Void) throws {
+    guard let archive = unzOpen64(url.path) else { return }
+    defer { unzClose(archive) }
+    try check()
+    guard let project = PackagePreview.read("Metadata/project_settings.config", in: archive, limit: 8 << 20),
+      let json = try? JSONSerialization.jsonObject(with: project) as? [String: Any],
+      let strings = json["filament_colour"] as? [String], !strings.isEmpty
+    else { return }
+    try check()
+    guard let config = PackagePreview.read("Metadata/model_settings.config", in: archive, limit: 8 << 20),
+      let document = try? XMLDocument(data: config, options: [.nodeLoadExternalEntitiesNever])
+    else { return }
+    try check()
+    let palette = try strings.map { value -> SIMD4<Float>? in
+      try check()
+      let hex = value.dropFirst()
+      guard value.first == "#", [6, 8].contains(hex.count), hex.allSatisfy(\.isHexDigit),
+        let rgb = UInt32(hex.prefix(6), radix: 16) else { return nil }
+      return SIMD4(Float(rgb >> 16), Float(rgb >> 8 & 255), Float(rgb & 255), 255) / 255
+    }
+    func assignedColor(_ element: XMLElement, fallback: SIMD4<Float>?) -> SIMD4<Float>? {
+      for field in element.elements(forName: "metadata")
+      where field.attribute(forName: "key")?.stringValue == "extruder" {
+        guard let text = field.attribute(forName: "value")?.stringValue,
+          let slot = Int(text), slot > 0, slot <= palette.count else { return fallback }
+        return palette[slot - 1] ?? fallback
+      }
+      return fallback
+    }
+    for object in document.rootElement()?.elements(forName: "object") ?? [] {
+      try check()
+      guard let id = UInt32(object.attribute(forName: "id")?.stringValue ?? "") else { continue }
+      var colors = ObjectColors(base: assignedColor(object, fallback: palette[0]))
+      for part in object.elements(forName: "part") {
+        try check()
+        if let partID = UInt32(part.attribute(forName: "id")?.stringValue ?? "") {
+          colors.parts[partID] = assignedColor(part, fallback: nil)
+        }
+      }
+      objects[id] = colors
+    }
   }
 }

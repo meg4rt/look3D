@@ -71,18 +71,11 @@ struct Importer {
       }
     }
     unsigned group, prop;
-    auto color = defaultColor;
     if (object->GetObjectLevelProperty(group, prop)) {
-      auto type = model->GetPropertyTypeByID(group);
-      sColor c{};
-      if (type == ePropertyType::BaseMaterial)
-        c = model->GetBaseMaterialGroupByID(group)->GetDisplayColor(prop);
-      else if (type == ePropertyType::Colors)
-        c = model->GetColorGroupByID(group)->GetColor(prop);
-      if (type == ePropertyType::Colors || type == ePropertyType::BaseMaterial)
-        color = simd_float4{float(c.m_Red), float(c.m_Green), float(c.m_Blue),
-                            255} /
-                255.f;
+      auto rgba = material(group, prop);
+      if (rgba)
+        colors[id] = simd_float4{float(rgba & 255), float((rgba >> 8) & 255),
+                                 float((rgba >> 16) & 255), 255} / 255.f;
     }
     // Avoid allocating property arrays for unpainted multi-million-triangle
     // prints.
@@ -101,7 +94,6 @@ struct Importer {
         }
       }
     }
-    colors[id] = color;
     meshes[id] = index;
     return index;
   }
@@ -114,10 +106,14 @@ struct Importer {
     if (active.size() > 200 || !active.insert(id).second)
       throw std::runtime_error("3MF 组件引用循环或层级过深");
     auto node = scene.node(name, parent, local);
+    scene.nodes[node].modelResourceID = obj->GetModelResourceID();
     if (obj->IsMeshObject()) {
       scene.nodes[node].mesh = loadMesh(model->GetMeshObjectByID(id), id);
       budget.addInstance(scene.meshes[scene.nodes[node].mesh]);
-      scene.nodes[node].color = colors.at(id);
+      if (auto found = colors.find(id); found != colors.end()) {
+        scene.nodes[node].color = found->second;
+        scene.nodes[node].hasMaterialColor = true;
+      }
     } else if (obj->IsComponentsObject()) {
       auto parts = model->GetComponentsObjectByID(id);
       for (unsigned i = 0; i < parts->GetComponentCount(); i++) {

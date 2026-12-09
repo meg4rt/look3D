@@ -68,6 +68,8 @@ struct Node {
   int parent, mesh;
   simd_double4x4 local;
   simd_float4 color;
+  uint32_t modelResourceID = 0;
+  bool hasMaterialColor = false;
 };
 struct MVScene {
   MVBounds bounds;
